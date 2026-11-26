@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This repository is archived.** This recipe now lives in [kindlingai/recipes](https://github.com/kindlingai/recipes), the Kindling recipes
+> monorepo, at [`step-5-preview/dgx-spark/4x/nvfp4-vllm`](https://github.com/kindlingai/recipes/tree/main/step-5-preview/dgx-spark/4x/nvfp4-vllm), with this repo's full history. Use
+> that folder for the current recipe, and open issues and pull requests in kindlingai/recipes.
+>
+> If that folder has since moved or been retired, the [recipe index](https://github.com/kindlingai/recipes#recipes)
+> lists every current recipe. The rest of this README is the recipe as it was when this repo was archived.
+
 # Step-5 Preview NVFP4 on four DGX Spark systems
 
 > **Note:** This is not a fully optimized recipe. It is meant to speed up testing from scratch.
